@@ -1,6 +1,6 @@
 import React, { useState, useCallback } from 'react';
 import { Plus, Download, Users, TrendingUp, UserCheck, UserX } from 'lucide-react';
-import { Lead, LeadFilters, CreateLeadPayload, UpdateLeadPayload } from '../types';
+import type { Lead, LeadFilters, CreateLeadPayload, UpdateLeadPayload } from '../types';
 import useLeads from '../hooks/useLeads';
 import useDebounce from '../hooks/useDebounce';
 import { useAuth } from '../context/AuthContext';

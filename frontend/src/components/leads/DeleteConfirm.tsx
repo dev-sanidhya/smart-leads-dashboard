@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { AlertTriangle } from 'lucide-react';
-import { Lead } from '../../types';
+import type { Lead } from '../../types';
 import Button from '../ui/Button';
 
 interface DeleteConfirmProps {

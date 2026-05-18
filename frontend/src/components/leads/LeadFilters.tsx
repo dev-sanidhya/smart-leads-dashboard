@@ -1,6 +1,6 @@
 import React from 'react';
 import { Search, SlidersHorizontal, X } from 'lucide-react';
-import { LeadFilters, LeadSource, LeadStatus, SortOrder } from '../../types';
+import type { LeadFilters, LeadSource, LeadStatus, SortOrder } from '../../types';
 import Input from '../ui/Input';
 import Select from '../ui/Select';
 import Button from '../ui/Button';

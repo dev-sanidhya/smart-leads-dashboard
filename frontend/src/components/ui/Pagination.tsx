@@ -1,6 +1,6 @@
 import React from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { PaginationMeta } from '../../types';
+import type { PaginationMeta } from '../../types';
 
 interface PaginationProps {
   meta: PaginationMeta;

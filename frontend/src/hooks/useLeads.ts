@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { Lead, LeadFilters, PaginationMeta, CreateLeadPayload, UpdateLeadPayload } from '../types';
+import type { Lead, LeadFilters, PaginationMeta, CreateLeadPayload, UpdateLeadPayload } from '../types';
 import { leadsApi } from '../services/api';
 import { AxiosError } from 'axios';
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { LeadStatus, LeadSource } from '../../types';
+import type { LeadStatus, LeadSource } from '../../types';
 
 type BadgeVariant = LeadStatus | LeadSource | 'admin' | 'sales';
 

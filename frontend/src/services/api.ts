@@ -1,5 +1,5 @@
-import axios, { AxiosError } from 'axios';
-import {
+import axios, { type AxiosError } from 'axios';
+import type {
   ApiResponse, Lead, User, LeadFilters,
   CreateLeadPayload, UpdateLeadPayload,
   AuthCredentials, RegisterPayload, PaginationMeta,

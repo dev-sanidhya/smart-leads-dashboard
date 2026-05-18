@@ -1,6 +1,6 @@
 import React from 'react';
 import { Mail, Calendar, User, FileText } from 'lucide-react';
-import { Lead } from '../../types';
+import type { Lead } from '../../types';
 import Badge from '../ui/Badge';
 
 interface LeadDetailProps {

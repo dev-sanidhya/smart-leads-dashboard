@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { CreateLeadPayload, Lead, LeadSource, LeadStatus } from '../../types';
+import type { CreateLeadPayload, Lead, LeadSource, LeadStatus } from '../../types';
 import Input from '../ui/Input';
 import Select from '../ui/Select';
 import Button from '../ui/Button';

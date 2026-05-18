@@ -1,6 +1,6 @@
 import React from 'react';
 import { Pencil, Trash2, Mail, Calendar } from 'lucide-react';
-import { Lead } from '../../types';
+import type { Lead } from '../../types';
 import Badge from '../ui/Badge';
 
 interface LeadCardProps {
